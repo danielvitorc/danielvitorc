@@ -18,13 +18,14 @@ Sou formado em **Análise e Desenvolvimento de Sistemas** e atuo conectando **de
 ## Contatos
 
 <div align="left">
-  <a href="https://www.linkedin.com/in/danielvitorc/" target="_blank">
+  <a href="https://www.linkedin.com/in/daniel-vitorc/">
     <img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn" />
   </a>
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=danielvitorcz@gmail.com" target="_blank">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=danielvitorcz@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" width="48" height="48" alt="E-mail" />
   </a>
 </div>
+
 
           
           
