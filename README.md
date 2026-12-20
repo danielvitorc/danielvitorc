@@ -5,7 +5,7 @@ Sou formado em Análise e Desenvolvimento de Sistemas e atuo no desenvolvimento 
 
 ## 🚀 Ferramentas e Tecnologias
 
-<div align="center">
+<div align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=python,django,react,docker,postgres" alt="Python, Django, React, Docker e PostgreSQL" />
   </a>
