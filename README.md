@@ -12,7 +12,14 @@ Sou formado em Análise e Desenvolvimento de Sistemas e atuo no desenvolvimento 
 </div>
           
 ## Contatos
-<a href="https://www.linkedin.com/in/daniel-vitorc" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+<div align="left">
+  <a href="https://www.linkedin.com/in/danielvitorc/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:danielvitorcz@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
+  </a>
+</div>
           
           
 <!--
