@@ -1,7 +1,11 @@
 ## Olá, me chamo Daniel 👋  
-**Desenvolvedor Back-end**
 
-Sou formado em Análise e Desenvolvimento de Sistemas e atuo no desenvolvimento de soluções para automação de processos administrativos, com foco em otimização de rotinas e ganho de eficiência operacional.
+Sou formado em **Análise e Desenvolvimento de Sistemas** e atuo conectando **desenvolvimento de software e dados**:
+
+- 📊 **BI & Análise de Dados:** construção de aplicações web voltadas à visualização e análise de dados.
+- 🌐 **Sistemas Internos:** desenvolvimento de aplicações web sob medida para demandas operacionais.
+- ⚙️ **Pipelines & Automações:** criação de rotinas de extração, tratamento de dados e automação de processos.
+
 
 ## 🚀 Ferramentas e Tecnologias
 
