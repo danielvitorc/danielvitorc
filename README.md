@@ -7,7 +7,7 @@ Sou formado em Análise e Desenvolvimento de Sistemas e atuo no desenvolvimento 
 
 <div align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,django,react,docker,postgres" alt="Python, Django, React, Docker e PostgreSQL" />
+    <img src="https://skillicons.dev/icons?i=git,python,django,react,docker,postgres" alt="Git, Python, Django, React, Docker e PostgreSQL" />
   </a>
 </div>
           
